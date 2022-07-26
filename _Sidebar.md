@@ -2,7 +2,7 @@
 - 팀
   - [Worklog](https://github.com/oxopolitics-internship-for-codestates/BePol/wiki/Team#worklog)
   - [Team Rule](https://github.com/oxopolitics-internship-for-codestates/BePol/wiki/Team#team-rule)
-  - [Team Stack](https://github.com/oxopolitics-internship-for-codestates/BePol/wiki/Team#stack)
+  - [Team Stack](https://github.com/oxopolitics-internship-for-codestates/BePol/wiki/Team#team-stack)
   - [회의록](https://github.com/oxopolitics-internship-for-codestates/BePol/projects)
 - 기획
   - [Requirements](https://github.com/oxopolitics-internship-for-codestates/BePol/wiki/Requirements)
