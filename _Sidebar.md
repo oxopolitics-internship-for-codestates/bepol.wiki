@@ -7,11 +7,11 @@
 - 기획
   - [Requirements](https://github.com/oxopolitics-internship-for-codestates/BePol/wiki/Requirements)
   - [DB schema](https://github.com/oxopolitics-internship-for-codestates/BePol/wiki/DB-Schema)
-  - [Rest API](https://github.com/oxopolitics-internship-for-codestates/BePol/wiki/RestAPI)
+  - [API-Documents](https://github.com/oxopolitics-internship-for-codestates/BePol/wiki/API-Documents)
   - [Wireframe](https://github.com/oxopolitics-internship-for-codestates/BePol/wiki/Wireframe)
 - Prototype
   - [Prototype](https://github.com/oxopolitics-internship-for-codestates/BePol/wiki/Prototype)
   - [Final Web View](https://github.com/oxopolitics-internship-for-codestates/BePol/wiki/Final-Web-View)
-  - [API-Documents](https://github.com/oxopolitics-internship-for-codestates/BePol/wiki/API-Documents)
+
 
 
