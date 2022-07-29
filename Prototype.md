@@ -12,7 +12,7 @@
 <details>
 <summary>모의법안 작성페이지</summary>
 <div markdown="1" >
-<img width="385" alt="스크린샷 2022-07-26 오전 9 18 35" src="https://user-images.githubusercontent.com/78033706/180896706-af73e509-1a5d-4500-8436-a5585cc91a93.png">
+<img width="878" alt="스크린샷 2022-07-29 오전 9 09 31" src="https://user-images.githubusercontent.com/78033706/181657221-ab08f2ef-a63f-458e-bba7-b00e2d47473a.png">
 </div>
 </details>
 
