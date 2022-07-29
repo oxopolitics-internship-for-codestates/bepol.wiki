@@ -7,7 +7,7 @@
 	"_id": ObjectID,
 	"username": string,
 	"gender": string,
-	"age": string,
+	"age": integer,
 	"code": string,
 }
 ```
@@ -18,7 +18,7 @@
 	"_id": ObjectID,
 	"createdAt": timestamp,
 	"title": string,
-	"user_id": ObjectID,
+	"userId": ObjectID,
 	"category": array,
 	"purport": string,
 	"contents": string,
@@ -32,8 +32,8 @@
 ```js
 {
 	"id": post_id + user_id,
-	"post_id": ObjectID,
-	"user_id": ObjectID,
+	"postId": ObjectID,
+	"userId": ObjectID,
 	"answer": boolean,
 }
 ```
@@ -42,20 +42,40 @@
 ```js
 {
 	"_id": ObjectID,
+        "username": string,
 	"createdAt": timestamp,
 	"updatedAt": timestamp,
-	"contents": ObjectID,
+	"contents": string,
 	"likes": integer,
-	"post_id": ObjectID,
-	"user_id": ObjectID,
+	"postId": ObjectID,
+	"userId": ObjectID,
 }
 ```
 
 ### comment_likes
 ```js
 {
-	"id": comment_id + user_id,
-	"comment_id": ObjectID,
-	"user_id": ObjectID,
+	"id": commentId + userId,
+	"commentId": ObjectID,
+	"userId": ObjectID,
+}
+```
+
+### post_statistics
+```js
+{
+	"id": commentId + userId,
+	"male10": Integer,
+	"male20": Integer,
+        "male30": Integer,
+        "male40": Integer,
+        "male50": Integer,
+        "male60": Integer,
+        "female10": Integer,
+	"female20": Integer,
+        "female30": Integer,
+        "female40": Integer,
+        "female50": Integer,
+        "female60": Integer,
 }
 ```
