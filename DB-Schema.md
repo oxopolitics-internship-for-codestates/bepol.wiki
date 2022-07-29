@@ -45,7 +45,7 @@
 	"createdAt": timestamp,
 	"updatedAt": timestamp,
 	"contents": ObjectID,
-	"likes": string,
+	"likes": integer,
 	"post_id": ObjectID,
 	"user_id": ObjectID,
 }
