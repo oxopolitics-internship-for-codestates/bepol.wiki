@@ -22,7 +22,13 @@
 	"category": array,
 	"purport": string,
 	"contents": string,
-	"attachments": array,
+	"attachments": [
+            {
+               fileName: string,
+               savedFileName: string,
+               path: string
+            },
+         ],
 	"agrees": integer, 
 	"disagrees": integer,
 }
