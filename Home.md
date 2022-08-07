@@ -4,7 +4,7 @@
 
 ## LOGO
 
-<div align="center"># 
+<div align="center">
 
   ## BePol은 어떤 서비스인가요?
   
