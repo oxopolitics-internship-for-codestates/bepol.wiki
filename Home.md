@@ -24,35 +24,4 @@
 <br>
 <br>
 
-
-## 어떤 기술이 사용되었나요?
-
-### Client
-![image](https://img.shields.io/badge/FRONT-JavaScript-%23F7DF1E?style=for-the-badge&logo=JavaScript)
-
-![image](https://img.shields.io/badge/FRONT-HTML-%23E34F26?style=for-the-badge&logo=HTML5)
-
-![imgae](https://img.shields.io/badge/FRONT-Styled%20Components-%23DB7093?style=for-the-badge&logo=styled-components)
-
-![image](https://img.shields.io/badge/FRONT-React-%2361DAFB?style=for-the-badge&logo=React)
-
-![image](https://img.shields.io/badge/FRONT-Redux-%23764ABC?style=for-the-badge&logo=Redux)
-
-
-
-### Server
-![image](https://img.shields.io/badge/BACK-JavaScript-%23F7DF1E?style=for-the-badge&logo=JavaScript)
-
-![image](https://img.shields.io/badge/BACK-Node.js-%23339933?style=for-the-badge&logo=Node.js)
-
-![image](https://img.shields.io/badge/BACK-EXPRESS-%23000000?style=for-the-badge&logo=Express)
-
-![image](https://img.shields.io/badge/BACK-MongoDB-%2347A248?style=for-the-badge&logo=MongoDB)
-
-![image](https://img.shields.io/badge/BACK-AWS%20ec2-%23232F3E?style=for-the-badge&logo=Amazon%20AWS)
-
-![image](https://img.shields.io/badge/BACK-AWS%20RDS-%23527FFF?style=for-the-badge&logo=AMAZON%20RDS)
-
-
-
 ## Architecture
