@@ -1,5 +1,156 @@
 # Worklog
 
+<h1> 어떤 일을 하였나요?  </h1>
+토글을 클릭해주세요! 
+<br>
+<br>
+<br>
+<details>
+<summary>나 수 민</summary>
+<ul>
+<li>
+<a href=https://github.com/soominna><img src=https://img.shields.io/badge/Github-soominna-181717?style=for-the-badge&logo=GitHub/></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack</li>
+  <p>NODE js, EXPRESS, MongoDB, Mongoose, AWS S3 Bucket</p>
+  <li><span>Contributions</span>
+    <ul>
+      <li>
+    <strong>Basic</strong>
+    <ul>
+      <li>아이디어 기획</li>
+      <li>데이터베이스 설계</li>
+      </li>
+    </ul>
+<ul>
+<li>
+    <strong>Back</strong>
+    <ul>
+      <li>데이터베이스 초기 설정 및 DDL 작성</li>
+      <li>카카오 소셜로그인(oAuth) API</li>
+      <li>발의문 CRD API</li>
+      <li>첨부파일 업로드 및 다운로드 기능</li>
+      <li>댓글 CRUD API</li>
+      <li>실시간 댓글 알림 기능</li>
+    </ul>
+  </li>  
+</ul>
+</details>
+<br>
+<details>
+<summary>송 혜 원</summary>
+<ul>
+  <li><a href=https://github.com/Hojewl><img src=https://img.shields.io/badge/Github-Hojewl-181717?style=for-the-badge&logo=GitHub/></a></li>
+  <li>Position: Front-End</li>
+  <li>Stack</li>
+  <p>HTML, Styled-Components, React, Redux</p>
+  <li><span>Contributions</span>
+    <ul>
+      <li>
+    <strong>Basic</strong>
+    <ul>
+      <li>아이디어 기획</li>
+      <li>프로토타입 설계</li>
+      </li>
+    </ul>
+<ul>
+<li>
+    <strong>Front</strong>
+    <ul>
+      <li>Redux 초기 설정</li>
+      <li>소셜로그인</li>
+      <ul>
+        <li>로그인 페이지 기본 구조 및 스타일</li>
+        <li>상태관리</li>
+        <li>컴포넌트</li>
+      </ul>
+      <li>헤더 컴포넌트</li>
+      <li>메인페이지</li>
+      <ul>
+        <li>메인페이지 기본 구조 및 스타일</li>
+        <li>상태관리</li>
+        <li>컴포넌트</li>
+      </ul>
+    </ul>
+  </li>  
+</ul>
+</details>
+<br>
+<details>
+<summary>이 승 연</summary>
+<ul>
+<li><a href=https://github.com/dltmddus1998><img src=https://img.shields.io/badge/Github-dltmddus1998-181717?style=for-the-badge&logo=GitHub/></a></li>
+  <li>Position: Back-End</li>
+  <li>Stack</li>
+  <p>NODE js, EXPRESS, MongoDB, Mongoose</p>
+  <li><span>Contributions</span>
+    <ul>
+      <li>
+    <strong>Basic</strong>
+    <ul>
+      <li>아이디어 기획</li>
+      <li>프로젝트 전체적인 흐름 및 태스크 관리</li>
+      <li>데이터베이스 설계</li>
+    </ul>
+<li>
+    <strong>Back</strong>
+    <ul>
+      <li>발의문 찬반투표 API</li>
+      <li>찬반투표 통계 API</li>
+      <li>발의문 전체 리스트 조건별 조회 API</li>
+      <li>발의문 hot3 리스트 설정 및 조회 API</li>
+      <li>찬반투표 현황 이메일 전송 기능</li>
+    </ul>
+  </li>  
+</ul>
+</details>
+<br>
+<details>
+<summary>이 승 준</summary>
+<ul>
+  <li><a href=https://github.com/lsj135779><img src=https://img.shields.io/badge/Github-lsj135779-181717?style=for-the-badge&logo=GitHub/></a> 
+ </li>
+  <li>Position: Front-End</li>
+  <li>Stack</li>
+  <p>HTML, Styled-Components, React, Redux</p>
+  <li><span>Contributions</span>
+<ul>
+  <li>
+    <strong>Basic</strong>
+    <ul>
+      <li>아이디어 기획</li>
+      <li>프로토타입 설계</li>
+    </ul>
+  </li>
+  <li>
+    <strong>Front-end</strong>
+    <ul>
+      <li> 법안 발의문 작성 페이지
+        <ul>
+          <li>작성 페이지 기본 구조 및 스타일</li>
+          <li>상태관리</li>
+          <li>컴포넌트</li>
+        </ul>
+      </li>
+      <li>법안 발의문 상세 페이지</li>
+      <ul>
+          <li>상세 페이지 기본 구조 및 스타일</li>
+          <li>상태관리</li>
+          <li>컴포넌트</li>
+        </ul>
+      <li>법안 발의문 상세 페이지 - 투표 및 통계</li>
+      <ul>
+          <li>통계 페이지 기본 구조 및 스타일</li>
+          <li>상태관리</li>
+          <li>컴포넌트</li>
+        </ul>
+    </ul>
+  </li>
+ 
+</ul>
+</details>
+
+
 # Team Rule
 ## 팀 규칙
 
