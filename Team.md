@@ -160,18 +160,30 @@ node: v.16.13.0
 
 npm: v.8.1.0
 # Team Stack
-🖥 **Front**
+### Client
+![image](https://img.shields.io/badge/FRONT-JavaScript-%23F7DF1E?style=for-the-badge&logo=JavaScript)
 
-Lan: `JavaScript` `HTML` `Styled-Component`
+![image](https://img.shields.io/badge/FRONT-HTML-%23E34F26?style=for-the-badge&logo=HTML5)
 
-FW: `React` `Redux` 
+![imgae](https://img.shields.io/badge/FRONT-Styled%20Components-%23DB7093?style=for-the-badge&logo=styled-components)
 
-💾 **Back**
+![image](https://img.shields.io/badge/FRONT-React-%2361DAFB?style=for-the-badge&logo=React)
 
-Lan: `JavaScript`
+![image](https://img.shields.io/badge/FRONT-Redux-%23764ABC?style=for-the-badge&logo=Redux)
 
-FW: `Node.js` `Express`
 
-DB: `MongoDB` 
 
-Deploy: `AWS EC2, RDS`
+### Server
+![image](https://img.shields.io/badge/BACK-JavaScript-%23F7DF1E?style=for-the-badge&logo=JavaScript)
+
+![image](https://img.shields.io/badge/BACK-Node.js-%23339933?style=for-the-badge&logo=Node.js)
+
+![image](https://img.shields.io/badge/BACK-EXPRESS-%23000000?style=for-the-badge&logo=Express)
+
+![image](https://img.shields.io/badge/BACK-MongoDB-%2347A248?style=for-the-badge&logo=MongoDB)
+
+![image](https://img.shields.io/badge/BACK-Mongoose-%2347A248?style=for-the-badge&logo=MongoDB)
+
+![image](https://img.shields.io/badge/BACK-AWS%20ec2-%23232F3E?style=for-the-badge&logo=Amazon%20AWS)
+
+![image](https://img.shields.io/badge/BACK-AWS%20RDS-%23527FFF?style=for-the-badge&logo=AMAZON%20RDS)
