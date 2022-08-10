@@ -57,7 +57,6 @@
 <li>
     <strong>Front</strong>
     <ul>
-      <li>Redux 초기 설정</li>
       <li>소셜로그인</li>
       <ul>
         <li>로그인 페이지 기본 구조 및 스타일</li>
@@ -125,6 +124,7 @@
   <li>
     <strong>Front-end</strong>
     <ul>
+      <li>Redux 초기 설정</li>
       <li> 법안 발의문 작성 페이지
         <ul>
           <li>작성 페이지 기본 구조 및 스타일</li>
