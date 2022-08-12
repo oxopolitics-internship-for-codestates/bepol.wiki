@@ -21,7 +21,9 @@
 ![스크린샷 2022-08-12 오후 12 27 33](https://user-images.githubusercontent.com/63045252/184280106-13f4073f-52b4-43bb-9b37-e1625faef4e1.png)
 
 ## 모의 법안 댓글 
-![스크린샷 2022-08-12 오후 12 28 02](https://user-images.githubusercontent.com/63045252/184280152-28f6698d-0a82-49af-b42c-c4321a55c788.png)
+![스크린샷 2022-08-12 오후 12 28 02](https://user-images.githubusercontent.com/63045252/184280152-28f6698d-0a82-49af-b42c-c4321a55c788.png) 
+  ### 댓글 무한스크롤
+![ezgif com-gif-maker (5)](https://user-images.githubusercontent.com/63045252/184283319-2c662786-519e-4f50-a941-15be56f4f25b.gif)
 
 
 
