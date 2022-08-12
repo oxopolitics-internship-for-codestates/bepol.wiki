@@ -1,4 +1,3 @@
-추후 추가 예정
 ## 메인 페이지
 ![mainpage](https://user-images.githubusercontent.com/63045252/184279187-15ee1382-33e7-4130-87cc-522eec3262bc.png)
 
